@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./anime-banner.gif" width="100%" alt="Cherry Blossom Banner"/>
+<img src="./anime%20banner.gif" width="100%" alt="Cherry Blossom Banner"/>
 
 </div>
 <div align="center">
