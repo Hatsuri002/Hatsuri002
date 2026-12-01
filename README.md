@@ -56,6 +56,18 @@
 
 </div>
 
+<div align="center">
+
+### 🌸 Featured Projects
+
+[![Sakura Timer](https://img.shields.io/badge/Sakura_Timer-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Sakura-Timer)
+
+An aesthetic Pomodoro timer with animated cherry blossoms,
+customizable focus sessions and study statistics.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hatsuri002.github.io/Sakura-Timer/)
+
+</div>
 <br>
 
 <table>
