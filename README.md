@@ -5,6 +5,16 @@
 </div>
 <div align="center">
 
+[![Discord](https://img.shields.io/badge/Discord-F7A8C4?style=for-the-badge&logo=discord&logoColor=0D1117)](https://discord.com/users/594900795791769652)
+[![Steam](https://img.shields.io/badge/Steam-F7A8C4?style=for-the-badge&logo=steam&logoColor=0D1117)](https://steamcommunity.com/profiles/76561198767898279/)
+[![Instagram](https://img.shields.io/badge/Instagram-F7A8C4?style=for-the-badge&logo=instagram&logoColor=0D1117)](https://www.instagram.com/hatsuri_02)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F7A8C4?style=for-the-badge&logo=linkedin&logoColor=0D1117)](https://www.linkedin.com/in/nyi-wunna-a02499453/)
+
+</div>
+
+<br>
+<div align="center">
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
 
 </div>
