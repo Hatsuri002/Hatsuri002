@@ -3,24 +3,33 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
 
 </div>
-
-<br>
-
-<div align="center">
+<table>
+<tr>
+<td width="60%">
 
 ### 🌸 About Me
-Student at Global Academy @ Siam University  
-Major in **Computer Science**  
-Interested in **coding, technology, and building projects**
 
-</div>
+- 🎓 Computer Science Student
+- 🏫 Global Academy @ Siam University
+- 💻 Learning, Coding & Building
+- 🎮 Gaming & Anime
+- 🌱 Exploring new technologies
 
+</td>
+<td width="40%">
+
+<img src="./anime.jpg.jpg" width="250" alt="Anime artwork"/>
+
+</td>
+</tr>
+</table>
 <br>
 
 <div align="center">
 
 ### 💻 Tech Stack
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode,docker,mysql&theme=dark" />
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode,docker,mysql&theme=dark"/>
 
 </div>
 
