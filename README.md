@@ -50,26 +50,40 @@
 
 <div align="center">
 
-### 💻 Tech Stack
-
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode,docker,mysql&theme=dark"/>
-
-</div>
-
-<div align="center">
-
 ### 🌸 Featured Projects
 
-[![Sakura Timer](https://img.shields.io/badge/Sakura_Timer-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Sakura-Timer)
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="top">
 
-An aesthetic Pomodoro timer with animated cherry blossoms,
-customizable focus sessions and study statistics.
+### 🌸 Sakura Timer
 
+An aesthetic Pomodoro timer with animated cherry blossoms, customizable focus sessions and study statistics.
+
+**HTML · CSS · JavaScript**
+
+[![Source Code](https://img.shields.io/badge/Source_Code-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Sakura-Timer)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hatsuri002.github.io/Sakura-Timer/)
 
-</div>
-<br>
+</td>
+<td width="50%" align="center" valign="top">
 
+### ♡ Hatsuri Portfolio
+
+A personal developer portfolio with pastel pink styling, animated cherry blossoms and responsive design.
+
+**HTML · CSS · JavaScript**
+
+[![Source Code](https://img.shields.io/badge/Source_Code-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Hatsuri-Portfolio)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hatsuri002.github.io/Hatsuri-Portfolio/)
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br>
 <table>
 <tr>
 <td width="50%">
