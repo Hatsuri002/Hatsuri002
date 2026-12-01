@@ -18,7 +18,7 @@ jobs:
         with:
           github_user_name: Hatsuri002
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFB6D5&color_dots=#161B22,#512B40,#9E4F73,#DB7093,#FFC0D9
 
       - name: Push snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
