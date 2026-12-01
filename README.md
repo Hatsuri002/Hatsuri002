@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Dark+mode+%2B+Pink+aesthetic;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
 
 </div>
 
