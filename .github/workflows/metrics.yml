@@ -22,7 +22,7 @@ jobs:
           base: header, activity, community, repositories
           config_timezone: Asia/Bangkok
           extras_css: |
-            h1, h2, h3, h4, a, .title {
+            h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
             }
             .field svg {
@@ -39,7 +39,7 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           extras_css: |
-            h1, h2, h3, h4, a, .title {
+            h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
             }
             .field svg {
@@ -56,7 +56,7 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 3
           extras_css: |
-            h1, h2, h3, h4, a, .title {
+            h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
             }
             .field svg {
@@ -75,7 +75,7 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_sections: most-used
           extras_css: |
-            h1, h2, h3, h4, a, .title {
+            h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
             }
             .field svg {
@@ -94,7 +94,7 @@ jobs:
           plugin_activity_visibility: public
           config_timezone: Asia/Bangkok
           extras_css: |
-            h1, h2, h3, h4, a, .title {
+            h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
             }
             .field svg {
