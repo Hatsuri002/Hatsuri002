@@ -1,8 +1,30 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=39FF14&center=true&vCenter=true&width=500&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Dark+mode+%2B+Pink+aesthetic;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
 
 </div>
+
+<br>
+
+<div align="center">
+
+### 🌸 About Me
+Student at Global Academy @ Siam University  
+Major in **Computer Science**  
+Interested in **coding, technology, and building projects**
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 💻 Tech Stack
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode,docker,mysql&theme=dark" />
+
+</div>
+
+<br>
 
 <table>
 <tr>
@@ -24,3 +46,11 @@
 </tr>
 </table>
 
+<br>
+
+<div align="center">
+
+### 🐍 Contribution Snake
+<img src="https://raw.githubusercontent.com/Hatsuri002/Hatsuri002/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+</div>
