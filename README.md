@@ -5,6 +5,11 @@
 </div>
 <div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=Hatsuri002&label=Profile+Views&color=F7A8C4&style=flat-square" alt="Profile Views"/>
+
+</div>
+<div align="center">
+
 <table align="center">
 <tr>
 <td width="60%" align="left" valign="middle">
@@ -65,6 +70,13 @@
 ### 🐍 Contribution Snake
 
 <img src="https://raw.githubusercontent.com/Hatsuri002/Hatsuri002/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
+
+</div>
+<div align="center">
+
+### 🎧 Currently Listening To
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31jcxwpynpdo22twtbc2gg633cgq&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color=f7a8c4&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31jcxwpynpdo22twtbc2gg633cgq&redirect=true)
 
 </div>
 
