@@ -3,9 +3,11 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F7A8C4&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Hatsuri;Computer+Science+Student;Learning+%7C+Coding+%7C+Building)](https://git.io/typing-svg)
 
 </div>
-<table>
+<div align="center">
+
+<table align="center">
 <tr>
-<td width="60%">
+<td width="60%" align="left" valign="middle">
 
 ### 🌸 About Me
 
@@ -16,14 +18,15 @@
 - 🌱 Exploring new technologies
 
 </td>
-<td width="40%">
+<td width="40%" align="center" valign="middle">
 
 <img src="./anime.jpg.jpg" width="250" alt="Anime artwork"/>
 
 </td>
 </tr>
 </table>
-<br>
+
+</div>
 
 <div align="center">
 
