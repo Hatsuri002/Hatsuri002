@@ -21,10 +21,13 @@ jobs:
           filename: github-metrics.svg
           base: header, activity, community, repositories
           config_timezone: Asia/Bangkok
-          config_css: |
-            h1, h2, h3 { color: #F7A8C4 !important; }
-            svg { color: #C9D1D9; }
-            .field svg { fill: #DB7093; }
+          extras_css: |
+            h1, h2, h3, h4, a, .title {
+              color: #F7A8C4 !important;
+            }
+            .field svg {
+              fill: #DB7093 !important;
+            }
 
       - name: Contribution Calendar
         uses: lowlighter/metrics@latest
@@ -35,10 +38,13 @@ jobs:
           base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          config_css: |
-            h1, h2, h3 { color: #F7A8C4 !important; }
-            svg { color: #C9D1D9; }
-            .field svg { fill: #DB7093; }
+          extras_css: |
+            h1, h2, h3, h4, a, .title {
+              color: #F7A8C4 !important;
+            }
+            .field svg {
+              fill: #DB7093 !important;
+            }
 
       - name: Starred Repositories
         uses: lowlighter/metrics@latest
@@ -49,10 +55,13 @@ jobs:
           base: ""
           plugin_stars: yes
           plugin_stars_limit: 3
-          config_css: |
-            h1, h2, h3 { color: #F7A8C4 !important; }
-            svg { color: #C9D1D9; }
-            .field svg { fill: #DB7093; }
+          extras_css: |
+            h1, h2, h3, h4, a, .title {
+              color: #F7A8C4 !important;
+            }
+            .field svg {
+              fill: #DB7093 !important;
+            }
 
       - name: Programming Languages
         uses: lowlighter/metrics@latest
@@ -65,10 +74,13 @@ jobs:
           plugin_languages_limit: 8
           plugin_languages_details: percentage
           plugin_languages_sections: most-used
-          config_css: |
-            h1, h2, h3 { color: #F7A8C4 !important; }
-            svg { color: #C9D1D9; }
-            .field svg { fill: #DB7093; }
+          extras_css: |
+            h1, h2, h3, h4, a, .title {
+              color: #F7A8C4 !important;
+            }
+            .field svg {
+              fill: #DB7093 !important;
+            }
 
       - name: Recent Activity
         uses: lowlighter/metrics@latest
@@ -81,7 +93,10 @@ jobs:
           plugin_activity_limit: 5
           plugin_activity_visibility: public
           config_timezone: Asia/Bangkok
-          config_css: |
-            h1, h2, h3 { color: #F7A8C4 !important; }
-            svg { color: #C9D1D9; }
-            .field svg { fill: #DB7093; }
+          extras_css: |
+            h1, h2, h3, h4, a, .title {
+              color: #F7A8C4 !important;
+            }
+            .field svg {
+              fill: #DB7093 !important;
+            }
