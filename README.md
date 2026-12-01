@@ -51,6 +51,18 @@ Interested in **coding, technology, and building projects**
 <div align="center">
 
 ### 🐍 Contribution Snake
-<img src="https://raw.githubusercontent.com/Hatsuri002/Hatsuri002/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+<img src="https://raw.githubusercontent.com/Hatsuri002/Hatsuri002/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
 
 </div>
+
+<br>
+
+<div align="center">
+
+  <p>🌸 Thanks for visiting my profile ♡</p>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=F7A8C4&height=120&section=footer" width="100%"/>
+
+</div>
+
