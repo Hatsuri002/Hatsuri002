@@ -37,7 +37,8 @@ jobs:
           filename: calendar.svg
           base: ""
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+          plugin_isocalendar_duration: half-year
+          config_timezone: Asia/Bangkok
           extras_css: |
             h1, h2, h3, h4, a, .title, .field-name {
               color: #F7A8C4 !important;
