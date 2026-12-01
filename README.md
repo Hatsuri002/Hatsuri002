@@ -80,6 +80,13 @@
 
 </div>
 
+<div align="center">
+
+### 🎮 Discord Presence
+
+[![Discord Presence](https://lanyard.cnrad.dev/api/594900795791769652?bg=0D1117&idleMessage=Probably%20gaming%20or%20coding%20%E2%99%A1&hideSpotify=true)](https://discord.com/users/594900795791769652)
+
+</div>
 <br>
 
 <div align="center">
