@@ -107,11 +107,8 @@ An explainable AI security scanner with prompt injection detection, risk scoring
 </td>
 </tr>
 <tr>
-<td width="50%">
-<img src="./languages.svg" alt="Programming Languages">
-</td>
-<td width="50%">
-<img src="./activity.svg" alt="Recent Activity">
+<td colspan="2" align="center">
+<img src="./languages.svg" width="100%" alt="Programming Languages">
 </td>
 </tr>
 </table>
