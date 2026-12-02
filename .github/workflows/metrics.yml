@@ -91,10 +91,11 @@ jobs:
           filename: activity.svg
           base: ""
           plugin_activity: yes
-          debug: yes
-          plugins_errors_fatal: yes
           plugin_activity_limit: 5
           plugin_activity_visibility: public
+          plugin_activity_filter: issue, pr, release, fork, review, ref/create
+          debug: no
+          plugins_errors_fatal: no
           config_timezone: Asia/Bangkok
           extras_css: |
             h1, h2, h3, h4, a, .title, .field-name {
