@@ -46,7 +46,6 @@
 </tr>
 </table>
 
-</div>
 
 <div align="center">
 
@@ -54,35 +53,48 @@
 
 <table align="center">
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 ### 🌸 Sakura Timer
 
-An aesthetic Pomodoro timer with animated cherry blossoms, customizable focus sessions and study statistics.
+An aesthetic Pomodoro timer with animated cherry blossoms and customizable study sessions.
 
 **HTML · CSS · JavaScript**
 
 [![Source Code](https://img.shields.io/badge/Source_Code-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Sakura-Timer)
+
 [![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hatsuri002.github.io/Sakura-Timer/)
 
 </td>
-<td width="50%" align="center" valign="top">
+<td width="33%" align="center" valign="top">
 
 ### ♡ Hatsuri Portfolio
 
-A personal developer portfolio with pastel pink styling, animated cherry blossoms and responsive design.
+A responsive personal developer portfolio with pastel pink styling and interactive animations.
 
 **HTML · CSS · JavaScript**
 
 [![Source Code](https://img.shields.io/badge/Source_Code-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/Hatsuri-Portfolio)
+
 [![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hatsuri002.github.io/Hatsuri-Portfolio/)
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🛡️ PromptGuard
+
+An explainable AI security scanner with prompt injection detection, risk scoring and analytics.
+
+**Python · Streamlit · NLP**
+
+[![Source Code](https://img.shields.io/badge/Source_Code-F7A8C4?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Hatsuri002/PromptGuard)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-DB7093?style=for-the-badge&logo=streamlit&logoColor=white)](https://hatsuri-promptguard.streamlit.app/)
 
 </td>
 </tr>
 </table>
-
 </div>
-
 <br>
 <table>
 <tr>
