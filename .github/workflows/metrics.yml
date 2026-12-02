@@ -91,6 +91,8 @@ jobs:
           filename: activity.svg
           base: ""
           plugin_activity: yes
+          debug: yes
+          plugins_errors_fatal: yes
           plugin_activity_limit: 5
           plugin_activity_visibility: public
           config_timezone: Asia/Bangkok
